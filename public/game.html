@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="ko">
+  <head>
+    <meta charset="utf-8" />
+    <title>Hidden Catch - Game</title>
+    <link rel="stylesheet" href="/style.css" />
+  </head>
+  <body>
+    <div id="app" class="container">
+      <header>
+        <h1>Hidden Catch</h1>
+        <div id="scoreboard"></div>
+      </header>
+
+      <section class="game-area">
+        <div class="image-column">
+          <div class="image-title">LEFT</div>
+          <canvas
+            id="leftCanvas"
+            class="game-canvas"
+            width="480"
+            height="320"
+          ></canvas>
+        </div>
+        <div class="image-column">
+          <div class="image-title">RIGHT (찾기)</div>
+          <canvas
+            id="rightCanvas"
+            class="game-canvas"
+            width="480"
+            height="320"
+          ></canvas>
+        </div>
+      </section>
+
+      <div class="game-controls">
+        <div id="status">상태: 대기중...</div>
+        <button id="startBtn">게임 시작(둘 중 한명이 누르면 시작)</button>
+      </div>
+    </div>
+
+    <script src="/socket.io/socket.io.js"></script>
+    <script src="/game.js"></script>
+  </body>
+</html>

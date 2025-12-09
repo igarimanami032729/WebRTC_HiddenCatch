@@ -1,0 +1,124 @@
+/* style.css */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+body {
+  font-family: "Noto Sans KR", system-ui, sans-serif;
+  background: linear-gradient(180deg, #0b1220 0%, #071025 100%);
+  color: #e6f0ff;
+  min-height: 100vh;
+}
+.centered {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 100vh;
+  flex-direction: column;
+  gap: 12px;
+}
+.container {
+  max-width: 1100px;
+  margin: 28px auto;
+  padding: 20px;
+}
+h1 {
+  font-size: 24px;
+  color: #fff;
+}
+.lobby-box {
+  background: rgba(255, 255, 255, 0.03);
+  padding: 20px;
+  border-radius: 10px;
+  border: 1px solid rgba(255, 255, 255, 0.03);
+  text-align: center;
+}
+input {
+  padding: 10px 12px;
+  border-radius: 8px;
+  border: 1px solid rgba(255, 255, 255, 0.06);
+  width: 220px;
+  background: rgba(255, 255, 255, 0.02);
+  color: #fff;
+}
+button {
+  padding: 10px 14px;
+  margin: 6px;
+  border-radius: 10px;
+  border: none;
+  background: #18a0fb;
+  color: #041428;
+  font-weight: 700;
+  cursor: pointer;
+}
+button:hover {
+  transform: translateY(-2px);
+  background: #0ea5ff;
+}
+.game-area {
+  display: flex;
+  gap: 18px;
+  justify-content: center;
+  align-items: flex-start;
+  margin-top: 14px;
+}
+.image-column {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+}
+.image-title {
+  font-size: 12px;
+  color: #9fb7d8;
+}
+.game-canvas {
+  border-radius: 10px;
+  background: #0b0f14;
+  box-shadow: 0 8px 30px rgba(0, 0, 0, 0.6);
+}
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+}
+#scoreboard {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+}
+.score-item {
+  background: rgba(255, 255, 255, 0.04);
+  padding: 6px 8px;
+  border-radius: 8px;
+  font-size: 13px;
+  color: #fff;
+}
+.game-controls {
+  margin-top: 12px;
+  display: flex;
+  gap: 10px;
+  justify-content: center;
+  align-items: center;
+}
+#status {
+  color: #cfe9ff;
+  padding: 4px 8px;
+}
+.hint {
+  color: #9fb7d8;
+  font-size: 13px;
+  margin-top: 8px;
+}
+@media (max-width: 900px) {
+  .game-area {
+    flex-direction: column;
+    align-items: center;
+  }
+  .game-canvas {
+    width: 320px;
+    height: 220px;
+  }
+}

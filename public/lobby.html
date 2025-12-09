@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="ko">
+  <head>
+    <meta charset="utf-8" />
+    <title>Hidden Catch - Lobby</title>
+    <link rel="stylesheet" href="/style.css" />
+  </head>
+  <body>
+    <div class="centered" id="app">
+      <h1>Hidden Catch</h1>
+
+      <div class="lobby-box">
+        <input id="roomInput" placeholder="방 번호 입력 (비워두면 자동 생성)" />
+
+        <div style="margin-top: 12px">
+          <button id="createBtn">방 만들기</button>
+          <button id="joinBtn">직접 입장</button>
+        </div>
+
+        <p class="hint">같은 방 번호로 다른 브라우저/탭에서 접속하세요.</p>
+      </div>
+    </div>
+
+    <!-- ⭐ 이제 내부 script 없이 lobby.js만 불러옴 -->
+    <script src="/lobby.js"></script>
+  </body>
+</html>
